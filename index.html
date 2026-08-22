@@ -1,0 +1,80 @@
+<html>
+
+<head>
+    <title>Exemplo de formulário</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Endereço</h2>
+        <button onclick="formulario.classList.remove('oculto')" class="btn-novo">Novo Endereço</button>
+        
+        <form id="formulario" class="form-card oculto">
+
+            <div class="form-group">
+                <label for="cep">CEP</label>
+                <input type="text" id="cep" maxlength="9" onblur="pesquisacep(this.value)" placeholder="ex: 00000-000">
+            </div>
+
+            <div class="form-group">
+                <label for="rua" disabled>Rua</label>
+                <input type="text" id="rua" disabled>
+            </div>
+
+            <div class="form-group">
+                <label for="bairro" disabled>Bairro</label>
+                <input type="text" id="bairro" disabled>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="cidade" disabled>Cidade</label>
+                    <input type="text" id="cidade" disabled>
+                </div>
+                <div class="form-group">
+                    <label for="uf" disabled>UF</label>
+                    <input type="text" id="uf" disabled>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="numero">Número</label>
+                <input type="text" id="numero" placeholder="ex: 123">
+            </div>
+            <div class="form-group">
+                <label for="complemento">Complemento</label>
+                <input type="text" id="complemento" placeholder="ex: apto 101">
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-submit">Enviar</button>
+                <button type="reset" class="btn btn-reset">Limpar</button>
+            </div>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>CEP</th>
+                    <th>Rua</th>
+                    <th>Bairro</th>
+                    <th>Cidade</th>
+                    <th>UF</th>
+                    <th>Número</th>
+                    <th>Complemento</th>
+                </tr>
+            </thead>
+            <tbody id="enderecos">
+                <!-- Dados serão inseridos aqui dinamicamente -->
+            </tbody>
+        </table>
+        <div class="btn-tabela">
+            <button onclick="limparTabela()">limpar</button>
+            <button type="button" onclick="exportarCSV()">exportar CSV</button>
+        </div>
+    </div>
+</body>
+
+</html>
