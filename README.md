@@ -6,12 +6,12 @@ Aplicação web responsiva e intuitiva para consulta automática de CEPs via int
 
 ## Funcionalidades
 
-* ** Consulta Automática de CEP:** Preenchimento automático dos campos de *Rua*, *Bairro*, *Cidade* e *UF* ao digitar o CEP.
-* ** Persistência com LocalStorage:** Os endereços cadastrados permanecem salvos no navegador, mesmo após atualizar ou fechar a página.
-* ** Exportação em CSV:** Função para exportar a lista de endereços cadastrados diretamente para um arquivo `.csv`.
-* ** UI Moderna e Responsiva:** Layout centralizado e estilizado com tons suaves (*Indigo* e *Slate*), feedback de carregamento animado nos campos e suporte a navegação por teclado.
-* ** Gerenciamento da Tabela:** Exibição dos dados organizados em colunas com opção para limpar o histórico completo.
-* ** Validação de Dados:** Tratamento para campos obrigatórios e preenchimento automático de hífen (`-`) quando o complemento não for informado.
+* **Consulta Automática de CEP:** Preenchimento automático dos campos de *Rua*, *Bairro*, *Cidade* e *UF* ao digitar o CEP.
+* **Persistência com LocalStorage:** Os endereços cadastrados permanecem salvos no navegador, mesmo após atualizar ou fechar a página.
+* **Exportação em CSV:** Função para exportar a lista de endereços cadastrados diretamente para um arquivo `.csv`.
+* **UI Moderna e Responsiva:** Layout centralizado e estilizado com tons suaves (*Indigo* e *Slate*), feedback de carregamento animado nos campos e suporte a navegação por teclado.
+* **Gerenciamento da Tabela:** Exibição dos dados organizados em colunas com opção para limpar o histórico completo.
+* **Validação de Dados:** Tratamento para campos obrigatórios e preenchimento automático de hífen (`-`) quando o complemento não for informado.
 
 ---
 
