@@ -137,3 +137,23 @@ function exportarCSV() {
     link.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
+// --- LÓGICA DO MODO ESCURO ---
+const btnTema = document.getElementById('btn-tema');
+
+// Aplica o tema salvo assim que a página carrega
+if (localStorage.getItem('tema') === 'escuro') {
+    document.body.classList.add('dark-mode');
+    if (btnTema) btnTema.textContent = '☀️ Modo Claro';
+}
+
+function alternarTema() {
+    document.body.classList.toggle('dark-mode');
+    const ehEscuro = document.body.classList.contains('dark-mode');
+    
+    if (btnTema) {
+        btnTema.textContent = ehEscuro ? '☀️ Modo Claro' : '🌙 Modo Escuro';
+    }
+    
+    // Salva a preferência do usuário
+    localStorage.setItem('tema', ehEscuro ? 'escuro' : 'claro');
+}

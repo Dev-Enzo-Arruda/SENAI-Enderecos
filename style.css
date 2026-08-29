@@ -246,3 +246,104 @@ tbody tr:last-child td {
         margin-bottom: 24px;
     }
 }
+/* Botão Alternar Tema */
+.btn-tema {
+  align-self: flex-end;
+  padding: 8px 16px;
+  background-color: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 12px;
+}
+
+.btn-tema:hover {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+/* --- ESTILOS DO MODO ESCURO --- */
+body.dark-mode {
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+body.dark-mode h2 {
+  color: #f8fafc;
+}
+
+body.dark-mode .form-card,
+body.dark-mode table {
+  background-color: #1e293b;
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode label {
+  color: #94a3b8;
+}
+
+body.dark-mode input {
+  background-color: #0f172a;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+body.dark-mode input:focus {
+  border-color: #818cf8;
+  background-color: #1e293b;
+}
+
+body.dark-mode input:disabled {
+  background-color: #0f172a;
+  color: #64748b;
+  border-color: #1e293b;
+}
+
+body.dark-mode th {
+  background-color: #0f172a;
+  color: #94a3b8;
+  border-bottom-color: #334155;
+}
+
+body.dark-mode td {
+  color: #e2e8f0;
+  border-bottom-color: #334155;
+}
+
+body.dark-mode tbody tr:hover {
+  background-color: #334155;
+}
+
+body.dark-mode .btn-novo,
+body.dark-mode .btn-tabela button {
+  background-color: #1e293b;
+  color: #818cf8;
+  border-color: #818cf8;
+}
+
+body.dark-mode .btn-novo:hover,
+body.dark-mode .btn-tabela button:hover {
+  background-color: #818cf8;
+  color: #ffffff;
+}
+
+body.dark-mode .btn-reset {
+  background-color: #334155;
+  color: #cbd5e1;
+  border-color: #475569;
+}
+
+body.dark-mode .btn-reset:hover {
+  background-color: #475569;
+  color: #ffffff;
+}
+
+body.dark-mode .btn-tema {
+  background-color: #1e293b;
+  color: #f8fafc;
+  border-color: #334155;
+}
